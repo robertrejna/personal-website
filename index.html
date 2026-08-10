@@ -95,7 +95,6 @@
     </aside>
 
     <div class="main-content">
-      <!--FINISH: research section? order/whether to show all projects?-->
       <article class="about active" data-page="about">
         <header>
           <h2 class="article-title">About Me</h2>
@@ -256,7 +255,19 @@
               </a>
             </li>
 
-            <!--FINISH -include all projects or not? + order?-->
+            <li class="project-item active">
+              <a href="assets\pdfs\EE FINAL Elliptic Curve Cryptography.pdf" target="_blank" class="project-card">
+                <div class="project-card-content">
+                  <span class="project-tag">EE Mathematics</span>
+                  <h3 class="project-card-title">Elliptic Curve Cryptography</h3>
+                </div>
+                <div class="project-card-action">
+                  <span>Read PDF</span>
+                  <ion-icon name="document-text-outline"></ion-icon>
+                </div>
+              </a>
+            </li>
+
             <li class="project-item active">
               <a href="https://github.com/robertrejna/recipe-app" target="_blank" class="project-card">
                 <div class="project-card-content">
@@ -287,7 +298,7 @@
               <a href="https://github.com/robertrejna/tic-tac-toe" target="_blank" class="project-card">
                 <div class="project-card-content">
                   <span class="project-tag">Java Application</span>
-                  <h3 class="project-card-title">Tic Tac Toe App with Different Programmed Opponents</h3>
+                  <h3 class="project-card-title">Tic Tac Toe App with Several Pre-Programmed Opponents</h3>
                 </div>
                 <div class="project-card-action">
                   <span>Visit Repository</span>
@@ -304,19 +315,6 @@
                 </div>
                 <div class="project-card-action">
                   <span>Visit Repository</span>
-                  <ion-icon name="document-text-outline"></ion-icon>
-                </div>
-              </a>
-            </li>
-
-            <li class="project-item active">
-              <a href="assets\pdfs\EE FINAL Elliptic Curve Cryptography.pdf" target="_blank" class="project-card">
-                <div class="project-card-content">
-                  <span class="project-tag">EE Mathematics</span>
-                  <h3 class="project-card-title">Elliptic Curve Cryptography</h3>
-                </div>
-                <div class="project-card-action">
-                  <span>Read PDF</span>
                   <ion-icon name="document-text-outline"></ion-icon>
                 </div>
               </a>
@@ -351,13 +349,11 @@
         </section>
       </article>
 
+      <!--
       <article class="research" data-page="research">
         <header>
           <h2 class="article-title">Research Overview</h2>
         </header>
-        <!--FINISH-->
-        <!-- Example Section -->
-        <!--
         <section class="about-text">
           <h3 class="h3 section-subtitle" style="margin-top: 0;">Title</h3>
           <div class="research-area-item" style="margin-bottom: 20px;">
@@ -367,8 +363,8 @@
             </p>
           </div>
         </section>
-      -->
       </article>
+      -->
 
       <article class="hockey" data-page="hockey">
         <header>
@@ -383,15 +379,7 @@
           </p>
         </section>
         <!--ADD NEW PHOTOS TO TOP OF DIV-->
-        <div class="pswp-gallery" id="gallery--with-custom-caption">
-          <a
-            href="assets/images/hockey/full/hockey1full.jpg"
-            data-pswp-width="4000"
-            data-pswp-height="6000"
-            target="_blank"
-          >
-            <img src="assets/images/hockey/thumbnail/hockey1thumb.jpg" alt="hockey image" />
-          </a>
+        <div class="pswp-gallery" id="gallery">
           <a
             href="assets/images/hockey/full/hockey2full.jpg"
             data-pswp-width="5038"
@@ -544,6 +532,14 @@
           >
             <img src="assets/images/hockey/thumbnail/hockey20thumb.jpg" alt="hockey image" />
           </a>
+          <a
+            href="assets/images/hockey/full/hockey1full.jpg"
+            data-pswp-width="4000"
+            data-pswp-height="6000"
+            target="_blank"
+          >
+            <img src="assets/images/hockey/thumbnail/hockey1thumb.jpg" alt="hockey image" />
+          </a>
         </div>
       </article>
 
@@ -573,11 +569,10 @@
   <script src="./assets/js/script.js"></script>
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-  <!--photoswipe with custom captions-->
   <script type="module">
     import PhotoSwipeLightbox from 'https://unpkg.com/photoswipe/dist/photoswipe-lightbox.esm.js';
     const lightbox = new PhotoSwipeLightbox({
-      gallery:'#gallery--with-custom-caption',
+      gallery:'#gallery',
       children:'a',
       pswpModule: () => import('https://unpkg.com/photoswipe/dist/photoswipe.esm.js')
     });
